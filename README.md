@@ -123,3 +123,4 @@ Multi-gigabyte `.wfmx` captures are supported, but opening them depends on free 
 Tektronix Tekscope is a product of Tektronix, Inc. Tektronix and Tekscope are trademarks of their respective owner. Feature availability and file format support vary by software version and instrument model.
 
 <!-- m:2da63fb546 -->
+
